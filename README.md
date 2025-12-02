@@ -1,2 +1,19 @@
-# Automated-Deployment
-Automated the deployment of a nodejs application on serverless aws ecs fargate with the image repository on ecr and cloud watch loging integrated with proper iam roles.
+# node-todo-cicd
+
+Run these commands:
+
+
+`sudo apt install nodejs`
+
+
+`sudo apt install npm`
+
+
+`npm install`
+
+`node app.js`
+
+or Run by docker compose
+
+test
+
